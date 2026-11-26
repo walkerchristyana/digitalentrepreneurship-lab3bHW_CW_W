@@ -149,3 +149,23 @@ button:hover {
     background: linear-gradient(135deg, #cc0000, #ff4444);
 }
 /* ADDED: Dashboard Styles Section - End */
+/* message board styles */
+.message-list {
+    list-style: none;
+    padding: 0;
+    margin: 15px 0 0;
+    text-align: left;
+    max-height: 250px;
+    overflow-y: auto;
+}
+
+.message-list li {
+    padding: 8px 0;
+    border-bottom: 1px solid #ffd6e8;
+    word-wrap: break-word;
+}
+
+.message-time {
+    font-size: 11px;
+    color: #a0668f;
+}
